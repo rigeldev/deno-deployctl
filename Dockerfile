@@ -1,3 +1,3 @@
-FROM denoland/deno:2.9.9
+FROM denoland/deno:2.9.10
 RUN deno install -gArf jsr:@deno/deployctl@1.13.1
 USER root
